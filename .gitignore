@@ -1,0 +1,7 @@
+.venv/
+data/
+*.zip
+*.pt
+__pycache__/
+check.py
+my_1.py
