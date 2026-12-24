@@ -1,6 +1,7 @@
 import torch
 import torch.nn as nn
 import torch.nn.functional as F
+import sys
 
 torch.manual_seed(0)
 data = torch.load("prepared.pt")
@@ -80,10 +81,11 @@ pop_scores[:, popular] = 1.0
 print("Popular  ->", fmt(measure(pop_scores, loved_test)))
 
 # ---- train with logQ (USE_LOGQ True) or without (False) ----
-USE_LOGQ = True
+USE_LOGQ = "--no-logq" not in sys.argv
+EPOCHS = 30
 best_state, best_ndcg = None, -1.0
 
-for epoch in range(1, 11):
+for epoch in range(1, EPOCHS + 1):
     model.train()
     total, batches = 0.0, 0
     for idx in torch.randperm(len(train)).split(4096):
@@ -120,4 +122,4 @@ if best_state is not None:
     print("Loaded best-val checkpoint")
 
 with torch.no_grad():
-    torch.save({"items": model.items(videos), "videos": videos}, "vectors.pt")
+    torch.save({"items": model.items(videos), "videos": videos}, "vectors.pt" if USE_LOGQ else "vectors_nologq.pt")

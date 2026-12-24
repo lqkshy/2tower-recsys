@@ -1,0 +1,32 @@
+Popular  -> recall=0.1556 hitrate=1.0000 precision=0.2467 ndcg=0.2662 mrr=0.4238
+Epoch 1: loss 8.865 | val ndcg 0.0452 | test recall=0.1442 hitrate=1.0000 precision=0.2335 ndcg=0.2879 mrr=0.6797
+Epoch 2: loss 8.379 | val ndcg 0.0464 | test recall=0.1429 hitrate=0.9993 precision=0.2308 ndcg=0.2730 mrr=0.4946
+Epoch 3: loss 8.328 | val ndcg 0.0490 | test recall=0.1556 hitrate=1.0000 precision=0.2473 ndcg=0.3242 mrr=0.7903
+Epoch 4: loss 8.307 | val ndcg 0.0517 | test recall=0.1404 hitrate=0.9950 precision=0.2216 ndcg=0.2727 mrr=0.5839
+Epoch 5: loss 8.260 | val ndcg 0.0558 | test recall=0.1404 hitrate=0.9894 precision=0.2043 ndcg=0.2662 mrr=0.5959
+Epoch 6: loss 8.205 | val ndcg 0.0565 | test recall=0.1833 hitrate=0.9993 precision=0.2573 ndcg=0.3463 mrr=0.7280
+Epoch 7: loss 8.153 | val ndcg 0.0553 | test recall=0.1820 hitrate=0.9986 precision=0.2492 ndcg=0.3392 mrr=0.7234
+Epoch 8: loss 8.123 | val ndcg 0.0553 | test recall=0.1723 hitrate=0.9986 precision=0.2294 ndcg=0.3129 mrr=0.6911
+Epoch 9: loss 8.107 | val ndcg 0.0558 | test recall=0.1711 hitrate=0.9979 precision=0.2138 ndcg=0.2964 mrr=0.6570
+Epoch 10: loss 8.096 | val ndcg 0.0569 | test recall=0.1756 hitrate=0.9965 precision=0.2170 ndcg=0.3029 mrr=0.6559
+Epoch 11: loss 8.087 | val ndcg 0.0571 | test recall=0.1762 hitrate=0.9972 precision=0.2199 ndcg=0.2893 mrr=0.5520
+Epoch 12: loss 8.079 | val ndcg 0.0574 | test recall=0.1789 hitrate=0.9950 precision=0.2185 ndcg=0.3054 mrr=0.6596
+Epoch 13: loss 8.070 | val ndcg 0.0570 | test recall=0.1797 hitrate=0.9957 precision=0.2203 ndcg=0.3142 mrr=0.6855
+Epoch 14: loss 8.062 | val ndcg 0.0577 | test recall=0.1846 hitrate=0.9965 precision=0.2306 ndcg=0.3150 mrr=0.6751
+Epoch 15: loss 8.053 | val ndcg 0.0578 | test recall=0.1929 hitrate=0.9972 precision=0.2382 ndcg=0.3314 mrr=0.7135
+Epoch 16: loss 8.045 | val ndcg 0.0576 | test recall=0.1908 hitrate=0.9986 precision=0.2444 ndcg=0.3159 mrr=0.5904
+Epoch 17: loss 8.037 | val ndcg 0.0579 | test recall=0.1935 hitrate=0.9993 precision=0.2456 ndcg=0.3250 mrr=0.6144
+Epoch 18: loss 8.029 | val ndcg 0.0579 | test recall=0.2030 hitrate=0.9979 precision=0.2569 ndcg=0.3384 mrr=0.6379
+Epoch 19: loss 8.022 | val ndcg 0.0579 | test recall=0.1852 hitrate=0.9957 precision=0.2340 ndcg=0.3056 mrr=0.5867
+Epoch 20: loss 8.014 | val ndcg 0.0588 | test recall=0.1906 hitrate=0.9986 precision=0.2435 ndcg=0.3114 mrr=0.5708
+Epoch 21: loss 8.006 | val ndcg 0.0588 | test recall=0.1788 hitrate=0.9986 precision=0.2238 ndcg=0.2932 mrr=0.5746
+Epoch 22: loss 7.998 | val ndcg 0.0586 | test recall=0.1848 hitrate=0.9986 precision=0.2331 ndcg=0.3064 mrr=0.6076
+Epoch 23: loss 7.990 | val ndcg 0.0589 | test recall=0.1812 hitrate=0.9979 precision=0.2265 ndcg=0.2901 mrr=0.5319
+Epoch 24: loss 7.983 | val ndcg 0.0588 | test recall=0.1732 hitrate=0.9972 precision=0.2196 ndcg=0.2881 mrr=0.5779
+Epoch 25: loss 7.975 | val ndcg 0.0586 | test recall=0.1792 hitrate=0.9965 precision=0.2256 ndcg=0.2961 mrr=0.5904
+Epoch 26: loss 7.969 | val ndcg 0.0592 | test recall=0.1875 hitrate=0.9986 precision=0.2344 ndcg=0.3055 mrr=0.5803
+Epoch 27: loss 7.963 | val ndcg 0.0592 | test recall=0.1946 hitrate=0.9993 precision=0.2493 ndcg=0.3232 mrr=0.6133
+Epoch 28: loss 7.958 | val ndcg 0.0590 | test recall=0.1889 hitrate=0.9979 precision=0.2419 ndcg=0.3194 mrr=0.6133
+Epoch 29: loss 7.953 | val ndcg 0.0590 | test recall=0.1892 hitrate=0.9965 precision=0.2446 ndcg=0.3154 mrr=0.6035
+Epoch 30: loss 7.949 | val ndcg 0.0595 | test recall=0.1934 hitrate=0.9986 precision=0.2508 ndcg=0.3232 mrr=0.6074
+Loaded best-val checkpoint
