@@ -1,5 +1,7 @@
 # Two-tower video recommender on KuaiRec
 
+**Result:** the two-tower model has 24% higher recall@50 than recommending popular videos. Re-ranking its top 200 raises recall from 0.193 to 0.244.
+
 Picks 50 videos a user is likely to like, using real watch logs from the Kuaishou short-video app.
 
 ## How it works
@@ -24,6 +26,20 @@ Picks 50 videos a user is likely to like, using real watch logs from the Kuaisho
 - Precision is about the same as the baseline.
 - Without logQ, the model does worse than the baseline on all four metrics.
 
+## Second step: re-ranking the top 200
+
+The two-tower model picks 200 videos, then they are re-ordered and the top 50 kept.
+
+| Order of the 200 | Recall | Precision | NDCG | MRR |
+|---|---|---|---|---|
+| Two-tower score | 0.1934 | 0.2508 | 0.3232 | 0.6074 |
+| Ranking model | 0.2441 | 0.3475 | 0.4463 | 0.7590 |
+| Shortest video first | **0.2510** | **0.3604** | **0.4815** | **0.8319** |
+
+- The ranking model (gradient boosting on two-tower score, video length, video like rate, video watch count and user like rate) raises recall by about 26% over the two-tower order.
+- Simply sorting by length does even better than the ranking model. "Liked" means watching at least 2 times the length, which favors short videos.
+- Stage 1 finds 30.9% of liked videos in its 200, which caps the recall of any re-ranking.
+
 ## Video vectors
 
 ![Video vectors in 2D](videos.png)
@@ -47,6 +63,7 @@ Category 28 forms visible groups and category 8 sits mostly on one side. Most ot
 python prepare.py
 python train.py
 python train.py --no-logq
+python rerank.py
 python plot.py
 ```
 

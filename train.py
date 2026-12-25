@@ -121,5 +121,8 @@ if best_state is not None:
     model.load_state_dict(best_state)
     print("Loaded best-val checkpoint")
 
+torch.save(model.state_dict(), "model.pt" if USE_LOGQ else "model_nologq.pt")
+
 with torch.no_grad():
-    torch.save({"items": model.items(videos), "videos": videos}, "vectors.pt" if USE_LOGQ else "vectors_nologq.pt")
+    torch.save({"items": model.items(videos), "videos": videos},
+               "vectors.pt" if USE_LOGQ else "vectors_nologq.pt")
