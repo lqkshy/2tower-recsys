@@ -1,12 +1,12 @@
 # Two-tower video recommender on KuaiRec
 
-**Result:** the two-tower model has 24% higher recall@50 than recommending popular videos. Re-ranking its top 200 raises recall from 0.193 to 0.244.
+**Result:** with logQ correction, the two-tower model has 24% higher recall@50 than recommending popular videos (without it, it does worse). Re-ranking raises recall from 0.193 to 0.244, though sorting by shortest video does slightly better (0.251).
 
 Picks 50 videos a user is likely to like, using real watch logs from the Kuaishou short-video app.
 
 ## How it works
 
-- **Liked:** total watch time on a video is at least 2 times its length.
+- **Liked:** total watch time on a video is at least 2 times its length. The KuaiRec paper uses "more than 2 times"; this project uses "2 times or more".
 - **User tower:** user ID → 64 numbers.
 - **Video tower:** video ID and category tags → 64 numbers.
 - **Score:** dot product of the two normalized vectors.
